@@ -97,3 +97,11 @@ dotnet ef database update
 | GET    | `/api/admin/pedidos`                  | Admin   | Listar todos os pedidos    | –                                                                      |
 | GET    | `/api/admin/pedidos/{id}`        | Admin   | Detalhes de um pedido      | –                                                                      |
 | PUT    | `/api/admin/pedidos/{id}/status` | Admin   | Atualizar status do pedido | `"Pago"` (valores: `"Pendente"`, `"Pago"`, `"Enviado"`, `"Concluído"`) |
+
+
+## Autor
+Desenvolvido por Pedro Ferreira
+
+pedrofls19@gmail.com
+
+Projeto com fins de estudo e portfólio profissional.
