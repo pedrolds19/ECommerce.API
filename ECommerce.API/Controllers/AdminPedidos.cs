@@ -7,19 +7,18 @@ using System;
 
 namespace ECommerce.API.Controllers;
 
-[Route("api/admin/orders")]
+[Route("api/admin/pedidos")]
 [ApiController]
 [Authorize(Roles = "Admin")]
-public class AdminOrdersController : ControllerBase
+public class AdminPedidosController : ControllerBase
 {
     private readonly ApplicationDbContext _context;
 
-    public AdminOrdersController(ApplicationDbContext context)
+    public AdminPedidosController(ApplicationDbContext context)
     {
         _context = context;
     }
 
-    // GET: api/admin/orders
     [HttpGet]
     public async Task<IActionResult> ObterPedidos()
     {
